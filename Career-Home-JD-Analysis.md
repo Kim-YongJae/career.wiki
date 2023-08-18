@@ -31,8 +31,8 @@
 * SuperApp 서비스 백엔드 개발
 * Hyperchatbot 서비스 백엔드 개발
 * 사용하는 기술:
-- Java / Spring Framework
-- Python / Pytorch, Tensorflow, ElasticSearch
+   - Java / Spring Framework
+   - Python / Pytorch, Tensorflow, ElasticSearch
 ### Requirements
 ### Good-to-have
 
