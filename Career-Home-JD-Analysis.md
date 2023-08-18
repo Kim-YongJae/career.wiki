@@ -4,9 +4,18 @@
 * 회사/팀/직무 소개(Job Description)
 * 자격 요건(Requirements)
 * 우대 사항(Good-to-have)
-### JD
-### Requirements
-### Good-to-have
+
+# 목록
+[넥슨 코리아 [인텔리전스랩스] 매치메이킹 서버 개발자](#넥슨-코리아-[인텔리전스랩스]-매치메이킹-서버-개발자)
+[티맥스 [TmaxAI] Back-end 개발 연구원](#티맥스-[TmaxAI]-Back-end-개발-연구원)
+[핫셀러(Hotseller) Python 백엔드 개발자](#핫셀러(Hotseller)-Python-백엔드-개발자)
+[카이어 인공지능 연구개발(AI Research)](#카이어-인공지능-연구개발(AI-Research))
+[메디인테크 C/C++, Python 로봇 제어 개발자](#메디인테크-C/C++,-Python-로봇-제어-개발자)
+[스카이랩스(SkyLabs) 딥러닝/머신러닝(AI) 개발자](#스카이랩스(SkyLabs)-딥러닝/머신러닝(AI)-개발자)
+[오케스트로 인공지능 서비스 연구개발자](#오케스트로-인공지능-서비스-연구개발자)
+[틸다 ML/DL 엔지니어](#틸다-ML/DL-엔지니어)
+[퀀타매트릭스 AI 엔지니어](#퀀타매트릭스-AI-엔지니어)
+[에임메드 Python 개발자](#에임메드-Python-개발자)
 
 ---
 
@@ -83,7 +92,28 @@
 
 ---
 
-## 📌 메디인테크  C/C++, Python 로봇 제어 개발자
+## 📌 카이어 인공지능 연구개발(AI Research)
+### JD
+- 딥러닝 머신비전, 시계열 데이터 분석 및 빅데이터 분석 알고리즘 연구 개발
+- Data shortage 환경을 극복할 수 있는 딥러닝 알고리즘 연구 개발
+- Supervised/unsupervised/semi-supervised learning, anomaly detection, active learning and etc.
+- 최신 기계학습 알고리즘 연구 및 논문 작성
+- 기계학습 알고리즘 및 소프트웨어 솔루션 개발
+
+### Requirements
+- 최신 딥러닝, 기계학습 이론에 대한 이해
+- 최신 딥러닝, 기계학습 논문을 이해하고 구현할 수 있는 역량
+- Python, TensorFlow, PyTorch, C/C++, TensorRT 등 프로그래밍 실무 역량
+- 주위 동료와 오픈 마인드로 의사소통하며 문제를 해결할 수 있는 communication 역량
+- 논리적으로 문제의 원인을 찾고, 끈기 있게 문제를 끝까지 해결하는 문제해결 역량
+- 새로운 지식을 빠르게 습득할 수 있는 학습 역량
+- 스스로의 업무 standard 를 높게 설정하고, 본인을 자기관리할 수 있는 프로의식
+### Good-to-have
+- 유관 전공 석박사 학위, CUDA 및 TensorRT 프로그래밍 역량 보유자 우대
+
+---
+
+## 📌 메디인테크 C/C++, Python 로봇 제어 개발자
 ### JD
 - 의료 로봇 응용 프로그램 개발 업무
 - 의료 로봇 모션 제어
