@@ -176,3 +176,49 @@
    - 기업 프로젝트 경험자
 
 ---
+
+## 📌 퀀타매트릭스 AI 엔지니어
+### JD
+- 패혈증 진단을 위해 생산된 이미지 데이터를 분석하여 환자에게 적합한 진단결과를 제공하기 위한 AI 모델 개발
+- 통계 (statistics) 및 시각화 (visualization) 기법을 이용하여 대량의 이미지부터 실행가능한 인사이트 (actionable insight) 도출
+- 개발된 AI모델의 진단 장비 임베딩(embedding)을 위한 소프트웨어 개발
+
+### Requirements
+- Computer Science, Computer Engineering, Data Science, 및 관련 전공 분야의 학사 학위 이상
+- Machine Learning/Deep Learning 분야에 대한 경력 3년 이상
+- 프로그래밍 언어 (Python, R, C/C++) 중 한 개 이상에 대한 경력 3년이상
+- AI개발 프레임워크 (PyTorch, numpy)에 대한 높은 숙련도
+- 이미지 처리를 위한 딥러닝 모델 (CNN/RNN/Transformers/Object Detection)에 대한 경험
+- 데이터 사이언스 (Data Aggregation, Model Validation, Sampling, and Visualization)에 대한 경험
+- 문제의 본질에 대해 고민하고, 근본적인 해결책을 찾기 위해 끊임없이 노력하시는 분.
+- 상호 이해를 위한 합리적 의사소통 능력을 가지신 분
+- 직접 개발한 AI모델이 실제 환자에게 쓰여 도움이 되는 소중한 경험을 해보고 싶은 분
+- 데이터 전처리부터 AI 모델 개발, SW 릴리즈까지의 모든 과정을 배워보고 싶은 분
+
+### Good-to-have
+- 미생물 및 생명공학에 관한 경험
+- 클라우드 컴퓨팅 및 MLOps에 관한 경험
+
+---
+
+## 📌 에임메드 Python 개발자
+### JD
+- AI 서비스 연구 및 개발
+- 서비스 운영 및 관리
+- Rest API 개발 및 유지보수
+
+### Requirements
+- 학력 : 초대졸 이상
+- 경력 : Python, Django 개발 업무 가능자
+
+**필수사항**
+- Python, Django, Flask, Fast API를 사용한 Project 유경험자
+- RestFul한 API 개발 해보신분
+- AI Model 학습에 깊은 관심이 있으신 분
+- 레퍼런스 체크 가능한 GitHub, Notion, Blog 등 포트폴리오 첨부 필수
+- 희망 연봉 기재 필수
+
+### Good-to-have
+- Tensorflow, Pytorch 경험 해보신 분
+- Transformer, Anaconda 경험자
+- 원활한 커뮤니케이션 능력
