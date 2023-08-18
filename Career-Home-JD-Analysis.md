@@ -83,3 +83,26 @@
 
 ---
 
+## 📌 메디인테크  C/C++, Python 로봇 제어 개발자
+### JD
+- 의료 로봇 응용 프로그램 개발 업무
+- 의료 로봇 모션 제어
+- C, C++, Python 등을 활용한 로봇 시나리오 구현
+- 의료 로봇 응용 프로그램 아키텍쳐 설계 및 구현
+
+### Requirements
+- Robot Engineering / Mechanical Engineering 에 대한 전반적인 이해
+- Linux 기반 C/C++, Python Programming 경험
+- 응용 프로그램 분야에 대한 포괄적 이해
+- 해외여행에 결격사유가 없는자
+
+### Good-to-have
+- 해당 분야 석사/ 박사 학위
+- Robot framework 개발 및 툴 사용 경험
+- Robot Hardware 관련 경험
+- 맥슨 모터 제어 관련 경험
+- ROS2 개발 관련 경험
+- Gazebo, NVIDIA ISSAC platform for Robotics, Webots  등 로봇 시뮬레이션 관련 경험
+
+---
+
