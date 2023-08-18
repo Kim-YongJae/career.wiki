@@ -23,5 +23,16 @@
 - 게임 개발 또는 라이브 서비스 경험 있으신 분
 
 - 게임 서버 또는 그와 유사한 분산 실시간 시스템의 상태 동기화 및 장애 허용 설계 경험 있으신 분
+
 ---
-## 📌 넥슨 코리아 [인텔리전스랩스] 매치메이킹 서버 개발자
+
+## 📌 티맥스 [TmaxAI] Back-end 개발 연구원
+### JD
+* SuperApp 서비스 백엔드 개발
+* Hyperchatbot 서비스 백엔드 개발
+* 사용하는 기술:
+- Java / Spring Framework
+- Python / Pytorch, Tensorflow, ElasticSearch
+### Requirements
+### Good-to-have
+
